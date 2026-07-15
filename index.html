@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marius Web Studio — Local Demo Sites</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Owner-facing sample websites for Las Vegas businesses. Speculative demos by Marius Web Studio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #07090d;
+      --panel: #11161f;
+      --text: #eef2f7;
+      --muted: #93a0b0;
+      --accent: #2ad9e6;
+      --volt: #c6ff3d;
+      --edge: rgba(255,255,255,.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "DM Sans", system-ui, sans-serif;
+      background:
+        radial-gradient(ellipse 80% 50% at 10% -10%, rgba(42,217,230,.18), transparent 50%),
+        radial-gradient(ellipse 60% 40% at 90% 0%, rgba(198,255,61,.1), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.55;
+    }
+    .wrap { width: min(100% - 2rem, 980px); margin: 0 auto; padding: 3rem 0 4rem; }
+    .badge {
+      display: inline-block;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid rgba(42,217,230,.35);
+      padding: .35rem .7rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-family: Syne, system-ui, sans-serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.1;
+      letter-spacing: -.03em;
+      margin: 0 0 .75rem;
+    }
+    h1 span {
+      background: linear-gradient(120deg, var(--accent), var(--volt));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .lede { color: var(--muted); max-width: 40rem; margin-bottom: 2rem; }
+    .owner {
+      background: #0a1a12;
+      border: 1px solid rgba(143,209,79,.25);
+      color: #b8e6c8;
+      padding: 1rem 1.15rem;
+      border-radius: 14px;
+      font-size: .9rem;
+      margin-bottom: 2.5rem;
+    }
+    .owner a { color: var(--accent); }
+    .owner strong { color: #d4f5c8; }
+    h2 {
+      font-family: Syne, system-ui, sans-serif;
+      font-size: 1.15rem;
+      margin: 2rem 0 1rem;
+      letter-spacing: -.02em;
+    }
+    .grid { display: grid; gap: .75rem; }
+    @media (min-width: 720px) { .grid { grid-template-columns: 1fr 1fr; } }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--panel);
+      border: 1px solid var(--edge);
+      border-radius: 14px;
+      padding: 1rem 1.1rem;
+      transition: transform .2s, border-color .2s, box-shadow .2s;
+    }
+    a.card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(42,217,230,.4);
+      box-shadow: 0 12px 40px rgba(0,0,0,.35);
+    }
+    .card .name { font-weight: 700; margin-bottom: .2rem; }
+    .card .meta { color: var(--muted); font-size: .85rem; }
+    .card .slug { color: var(--accent); font-size: .78rem; margin-top: .45rem; font-family: ui-monospace, monospace; }
+    footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="badge">demo.usemarius.com · <a href="/portfolio/" style="color:inherit">full portfolio →</a></div>
+    <h1>We already built the site.<br /><span>You just need to say yes.</span></h1>
+    <p class="lede">
+      Speculative sample websites for real Las Vegas businesses. Built for walk-in pitches —
+      real phones, addresses, and public ratings where available. Not official sites.
+    </p>
+    <div class="owner">
+      <strong>Business owner?</strong>
+      First month free · $75/mo managed · Setup special $399 ·
+      <a href="tel:+19102645761">Call/text Matt 910-264-5761</a> ·
+      <a href="mailto:matt@usemarius.com">matt@usemarius.com</a> ·
+      <a href="https://usemarius.com">usemarius.com</a>
+    </div>
+
+    <h2>Batch 2 — no branded website (walk-in ready)</h2>
+    <div class="grid">
+      <a class="card" href="/cheyenne-square-barber/"><div class="name">Cheyenne Square Barber Shop</div><div class="meta">(702) 399-2194 · 4.9★ · North Las Vegas</div><div class="slug">/cheyenne-square-barber/</div></a>
+      <a class="card" href="/good-luck-barber-studio/"><div class="name">Good Luck Barber Studio</div><div class="meta">(702) 704-3267 · 5.0★ · Downtown LV</div><div class="slug">/good-luck-barber-studio/</div></a>
+      <a class="card" href="/valencia-nails-spa/"><div class="name">Valencia Nails &amp; Spa</div><div class="meta">(702) 366-7084 · 230+ reviews · N Eastern</div><div class="slug">/valencia-nails-spa/</div></a>
+      <a class="card" href="/raindrops-barber/"><div class="name">Raindrops Barber Shop</div><div class="meta">(702) 485-7407 · 5.0★ 270+ · Charleston</div><div class="slug">/raindrops-barber/</div></a>
+      <a class="card" href="/ace-barbershop-dtlv/"><div class="name">Ace Barbershop DTLV</div><div class="meta">(725) 206-9049 · Inclusive shop · E Charleston</div><div class="slug">/ace-barbershop-dtlv/</div></a>
+      <a class="card" href="/lous-auto-repair/"><div class="name">Lou's Auto Repair LLC</div><div class="meta">(702) 468-4148 · 4.9★ · Auto repair</div><div class="slug">/lous-auto-repair/</div></a>
+      <a class="card" href="/smaltz-mobile-detailing/"><div class="name">Smaltz Mobile Detailing</div><div class="meta">(702) 588-2401 · 5.0★ 91+ · Mobile</div><div class="slug">/smaltz-mobile-detailing/</div></a>
+      <a class="card" href="/perez-lawn-care/"><div class="name">Perez Maintenance &amp; Lawn Care</div><div class="meta">(702) 769-8093 · 4.9★ · Lawn routes</div><div class="slug">/perez-lawn-care/</div></a>
+      <a class="card" href="/casa-victoria-alterations/"><div class="name">Alterations Casa-Victoria</div><div class="meta">(702) 994-1629 · 5.0★ · W Charleston</div><div class="slug">/casa-victoria-alterations/</div></a>
+      <a class="card" href="/lolas-alterations-bonanza/"><div class="name">Lola's Alterations</div><div class="meta">(702) 633-5259 · 4.9★ · E Charleston</div><div class="slug">/lolas-alterations-bonanza/</div></a>
+    </div>
+
+    <h2>Batch 1 — earlier demos</h2>
+    <div class="grid">
+      <a class="card" href="/acx-llc/"><div class="name">ACX LLC</div><div class="meta">HVAC / plumbing · (702) 541-6000</div><div class="slug">/acx-llc/</div></a>
+      <a class="card" href="/detail-central-pros/"><div class="name">Detail Central by Mr H</div><div class="meta">Ceramic &amp; detailing · (702) 480-9511</div><div class="slug">/detail-central-pros/</div></a>
+      <a class="card" href="/cactus-cooler-pools/"><div class="name">Cactus Cooler Pools</div><div class="meta">Pool service · (702) 703-2950</div><div class="slug">/cactus-cooler-pools/</div></a>
+      <a class="card" href="/thai-healing-skye-canyon/"><div class="name">Thai Healing Solutions Spa</div><div class="meta">Skye Canyon wellness</div><div class="slug">/thai-healing-skye-canyon/</div></a>
+      <a class="card" href="/legends-barber-skye-canyon/"><div class="name">Legends Barber Studio</div><div class="meta">Skye Canyon barber</div><div class="slug">/legends-barber-skye-canyon/</div></a>
+      <a class="card" href="/desert-palms-landscaping/"><div class="name">Desert Palms Landscaping</div><div class="meta">North Las Vegas landscaping</div><div class="slug">/desert-palms-landscaping/</div></a>
+      <a class="card" href="/odin-handyman/"><div class="name">Odin Handyman</div><div class="meta">Home services / appliances</div><div class="slug">/odin-handyman/</div></a>
+      <a class="card" href="/skye-nail-lounge/"><div class="name">Skye Nail Lounge</div><div class="meta">Skye Canyon nails</div><div class="slug">/skye-nail-lounge/</div></a>
+      <a class="card" href="/your-nail-salon-skye/"><div class="name">Your Nail Salon — Skye</div><div class="meta">Skye Canyon nails</div><div class="slug">/your-nail-salon-skye/</div></a>
+      <a class="card" href="/groomer-has-it/"><div class="name">Groomer Has It</div><div class="meta">Pet grooming · Hualapai</div><div class="slug">/groomer-has-it/</div></a>
+      <a class="card" href="/pink-nails-hualapai/"><div class="name">Pink Nails Hualapai</div><div class="meta">Nail salon · Hualapai</div><div class="slug">/pink-nails-hualapai/</div></a>
+    </div>
+
+    <footer>
+      Marius Web Studio · sample demos only ·
+      <a href="https://usemarius.com">usemarius.com</a>
+    </footer>
+  </div>
+</body>
+</html>

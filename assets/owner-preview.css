@@ -1,0 +1,156 @@
+/* Marius owner-preview layer: slim demo bar + collapsible owner drawer.
+   Deliberately restrained — the customer site is the star. */
+
+.mw-bar {
+  position: relative;
+  z-index: 120;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.45rem 0.9rem;
+  background: #101216;
+  color: #e8e9eb;
+  font: 500 0.78rem/1.3 system-ui, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.mw-bar strong {
+  font-weight: 700;
+  color: #fff;
+}
+
+.mw-bar button {
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: transparent;
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.18rem 0.7rem;
+  font: 600 0.72rem/1.3 system-ui, sans-serif;
+}
+
+.mw-bar button:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+body.mw-present .mw-bar,
+body.mw-present .mw-drawer {
+  display: none;
+}
+
+.mw-drawer {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 130;
+  background: #101216;
+  color: #e8e9eb;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  max-height: min(78vh, 34rem);
+  overflow-y: auto;
+  transform: translateY(102%);
+  transition: transform 0.3s ease;
+  font-family: system-ui, sans-serif;
+}
+
+.mw-drawer.is-open {
+  transform: none;
+  box-shadow: 0 -18px 48px rgba(0, 0, 0, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mw-drawer {
+    transition: none;
+  }
+}
+
+.mw-drawer-inner {
+  width: min(100% - 2rem, 46rem);
+  margin-inline: auto;
+  padding: 1.4rem 0 1.8rem;
+}
+
+.mw-drawer h2 {
+  font: 700 1.05rem/1.2 system-ui, sans-serif;
+  margin: 0 0 0.25rem;
+  color: #fff;
+}
+
+.mw-drawer h3 {
+  font: 700 0.8rem/1.2 system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: #9aa0a8;
+  margin: 1.2rem 0 0.4rem;
+}
+
+.mw-drawer p,
+.mw-drawer li {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #cfd3d8;
+}
+
+.mw-drawer ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.mw-offer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.6rem 0;
+}
+
+.mw-offer span {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+  font: 600 0.8rem/1.3 system-ui, sans-serif;
+  color: #fff;
+}
+
+.mw-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.9rem;
+}
+
+.mw-contact a {
+  background: #fff;
+  color: #101216;
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 0.55rem 1rem;
+  font: 700 0.85rem/1.2 system-ui, sans-serif;
+}
+
+.mw-contact a.mw-ghost {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.mw-close {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.9rem;
+  border: 0;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border-radius: 999px;
+  width: 2rem;
+  height: 2rem;
+  font-size: 1rem;
+}
+
+.mw-drawer-wrap {
+  position: relative;
+}
+
+.mw-note {
+  font-size: 0.75rem !important;
+  color: #8b9097 !important;
+}

@@ -1,0 +1,117 @@
+/* Valencia Nails & Spa — citrus warmth: orange blossom, terracotta, cream */
+:root {
+  --bg: #faf3e7;
+  --ink: #46281a;
+  --muted: #8a6a55;
+  --accent: #c75a28;
+  --accent-ink: #fff;
+  --surface: #fff;
+  --line: rgba(70, 40, 26, 0.16);
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-body: "Karla", system-ui, sans-serif;
+}
+
+/* bar */
+.bar { position: sticky; top: 0; z-index: 40; background: var(--bg); border-bottom: 1px solid var(--line); }
+.bar-in { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.7rem 0; }
+.mark { font-family: var(--font-display); font-size: 1.35rem; text-decoration: none; color: var(--ink); }
+.mark em { color: var(--accent); font-style: normal; }
+.bar nav ul { display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
+.bar nav a { text-decoration: none; font-weight: 500; }
+.bar nav a:hover { color: var(--accent); }
+.nav-btn { display: none; border: 1px solid var(--line); background: none; padding: 0.35rem 0.9rem; border-radius: 999px; }
+.bar-call { font-weight: 700; color: var(--accent); text-decoration: none; white-space: nowrap; }
+
+/* hero */
+.hero { padding: 3.5rem 0 4rem; }
+.hero-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2.5rem; align-items: center; }
+.kicker { text-transform: uppercase; letter-spacing: 0.18em; font-size: 0.72rem; font-weight: 700; color: var(--accent); }
+.hero h1 { font-size: clamp(2.6rem, 8vw, 4.8rem); font-weight: 400; margin: 0.5rem 0 1rem; }
+.hero h1 em { color: var(--accent); }
+.hero-line { font-size: 1.1rem; max-width: 40ch; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.4rem 0 0.8rem; }
+.btn { display: inline-block; text-decoration: none; font-weight: 700; padding: 0.85rem 1.6rem; border-radius: 999px; }
+.btn-solid { background: var(--accent); color: var(--accent-ink); }
+.btn-solid:hover { background: #a94a20; }
+.btn-line { border: 1.5px solid var(--ink); color: var(--ink); }
+.btn-line:hover { background: var(--ink); color: var(--bg); }
+.hero-note { color: var(--muted); font-size: 0.9rem; }
+
+.arch { display: flex; justify-content: center; }
+.arch-in {
+  width: min(100%, 19rem); aspect-ratio: 3 / 4.1;
+  border-radius: 50% 50% 0 0 / 42% 42% 0 0;
+  background:
+    radial-gradient(130% 100% at 50% 0%, #e9924f 0%, var(--accent) 55%, #8f3a14 100%);
+  border: 6px double #f3d9b8;
+  display: flex; align-items: flex-end; justify-content: center;
+  box-shadow: 0 22px 44px rgba(143, 58, 20, 0.28);
+}
+.arch-in span {
+  font-family: var(--font-display); font-style: italic; color: #fbeacf;
+  font-size: clamp(6rem, 16vw, 10rem); line-height: 0.8; padding-bottom: 1.5rem;
+}
+
+/* menu */
+.menu { background: var(--surface); border-block: 1px solid var(--line); padding: 3.5rem 0; }
+h2 { font-size: clamp(1.9rem, 5vw, 2.7rem); font-weight: 400; }
+.sub { color: var(--muted); margin-bottom: 2rem; }
+.menu-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.menu-cols h3 {
+  font-family: var(--font-display); font-size: 1.35rem; font-weight: 400; color: var(--accent);
+  border-bottom: 2px solid var(--accent); padding-bottom: 0.35rem;
+}
+.menu-cols ul { list-style: none; margin: 0.8rem 0 0; padding: 0; }
+.menu-cols li { padding: 0.45rem 0; border-bottom: 1px dotted var(--line); }
+
+/* hours */
+.hours { padding: 3.5rem 0; text-align: center; }
+.hours-in h2 { margin-bottom: 1.5rem; }
+.hours-cards { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+.hours-card {
+  background: var(--accent); color: #fbeacf; border-radius: 50% 50% 14px 14px / 30% 30% 14px 14px;
+  padding: 1.6rem 2.4rem 1.3rem; display: grid; gap: 0.2rem; min-width: 13rem;
+}
+.hours-card strong { font-size: 1.05rem; }
+.hours-note { margin-top: 1.4rem; color: var(--muted); }
+.hours-note a { color: var(--accent); font-weight: 700; }
+
+/* salon */
+.salon { padding: 0 0 3.5rem; }
+.salon-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 2rem; align-items: center; }
+.salon address { font-style: normal; line-height: 1.6; margin: 0.8rem 0; }
+.salon p { color: var(--muted); }
+.salon iframe { width: 100%; min-height: 19rem; border: 1px solid var(--line); border-radius: 50% 50% 16px 16px / 12% 12% 16px 16px; }
+
+/* footer */
+.foot { border-top: 1px solid var(--line); padding: 1.4rem 0 5.5rem; font-size: 0.9rem; color: var(--muted); }
+.foot a { color: var(--accent); font-weight: 700; }
+.foot-demo { font-size: 0.78rem; }
+
+.sticky-call {
+  position: fixed; left: 1rem; right: 1rem; bottom: 0.8rem; z-index: 60;
+  background: var(--ink); color: var(--bg); text-align: center; text-decoration: none;
+  font-weight: 700; padding: 0.9rem; border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(70, 40, 26, 0.35); display: none;
+}
+
+@media (max-width: 800px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .arch { order: -1; }
+  .arch-in { width: min(70%, 15rem); }
+  .menu-cols { grid-template-columns: 1fr; gap: 1.4rem; }
+  .salon-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .bar nav ul {
+    display: none; position: absolute; left: 0; right: 0; top: 100%;
+    background: var(--bg); border-bottom: 1px solid var(--line);
+    flex-direction: column; gap: 0; padding: 0.5rem 1.25rem 1rem;
+  }
+  body.nav-open .bar nav ul { display: flex; }
+  .bar nav ul a { display: block; padding: 0.6rem 0; }
+  .nav-btn { display: block; }
+  .bar-call { display: none; }
+  .sticky-call { display: block; }
+}

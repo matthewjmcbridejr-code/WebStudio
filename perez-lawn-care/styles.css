@@ -1,0 +1,106 @@
+/* Perez Maintenance & Lawn Care — hardworking green: grass, soil, paper-white */
+:root {
+  --bg: #f4f1e6;
+  --ink: #22301f;
+  --muted: #66705e;
+  --accent: #2e7d32;
+  --accent-ink: #fff;
+  --soil: #5d4632;
+  --surface: #fff;
+  --line: rgba(34, 48, 31, 0.16);
+  --font-display: "Zilla Slab", serif;
+  --font-body: "Source Sans 3", system-ui, sans-serif;
+}
+
+/* bar */
+.bar { position: sticky; top: 0; z-index: 40; background: var(--bg); border-bottom: 2px solid var(--accent); }
+.bar-in { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.65rem 0; }
+.mark { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; text-decoration: none; color: var(--accent); }
+.mark span { color: var(--ink); font-weight: 600; font-size: 0.95rem; }
+.bar nav ul { display: flex; gap: 1.4rem; list-style: none; margin: 0; padding: 0; }
+.bar nav a { text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+.bar nav a:hover { color: var(--accent); }
+.nav-btn { display: none; border: 1px solid var(--line); background: none; padding: 0.35rem 0.9rem; border-radius: 6px; }
+.bar-call { font-weight: 700; color: var(--accent); text-decoration: none; white-space: nowrap; }
+
+/* hero */
+.hero {
+  padding: 3.8rem 0 4rem;
+  background: linear-gradient(180deg, var(--bg) 82%, #e4ddc9 100%);
+}
+.hero-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 2.5rem; align-items: center; }
+.kicker { text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.74rem; font-weight: 700; color: var(--soil); }
+.hero h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.8rem, 9vw, 5rem); line-height: 1; margin: 0.5rem 0 1rem; }
+.hero h1 span { color: var(--accent); }
+.hero-line { font-size: 1.1rem; max-width: 40ch; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.3rem; }
+.btn { display: inline-block; text-decoration: none; font-weight: 700; padding: 0.85rem 1.5rem; border-radius: 8px; }
+.btn-green { background: var(--accent); color: var(--accent-ink); }
+.btn-green:hover { background: #256628; }
+.btn-soil { border: 2px solid var(--soil); color: var(--soil); }
+.btn-soil:hover { background: var(--soil); color: #fff; }
+.btn-cream { background: var(--bg); color: var(--ink); }
+.btn-outline { border: 2px solid rgba(255, 255, 255, 0.7); color: #fff; }
+
+/* checklist */
+.checklist { list-style: none; margin: 0; padding: 1.4rem 1.5rem; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 14px 30px rgba(34, 48, 31, 0.12); display: grid; gap: 0.15rem; }
+.checklist li { position: relative; padding: 0.55rem 0 0.55rem 2.1rem; border-bottom: 1px dashed var(--line); font-weight: 600; }
+.checklist li:last-child { border-bottom: 0; }
+.checklist li::before {
+  content: "✓"; position: absolute; left: 0; top: 50%; transform: translateY(-50%);
+  width: 1.4rem; height: 1.4rem; border-radius: 50%;
+  background: var(--accent); color: #fff; font-size: 0.85rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* plans */
+.work { padding: 3.5rem 0; }
+h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.8rem, 5vw, 2.5rem); }
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.8rem 0 1rem; align-items: stretch; }
+.plans article { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1.4rem; }
+.plans article.is-mid { border: 2px solid var(--accent); box-shadow: 0 12px 26px rgba(46, 125, 50, 0.18); }
+.plans h3 { font-family: var(--font-display); color: var(--accent); font-size: 1.25rem; }
+.plans p { color: var(--muted); margin: 0; }
+.plans-note { color: var(--muted); }
+
+/* area */
+.area { background: var(--surface); border-block: 1px solid var(--line); padding: 3.5rem 0; }
+.area-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2rem; align-items: center; }
+.area iframe { width: 100%; min-height: 19rem; border: 1px solid var(--line); border-radius: 12px; }
+.area p { color: var(--muted); max-width: 46ch; }
+.area-fact { font-family: var(--font-display); font-size: 1.25rem; color: var(--ink) !important; font-weight: 700; }
+
+/* estimate */
+.estimate { background: var(--soil); color: #f6efe4; padding: 3.5rem 0; }
+.estimate h2 { color: #fff; }
+.est-steps { margin: 1.2rem 0 1.6rem; padding-left: 1.3rem; display: grid; gap: 0.5rem; font-size: 1.05rem; max-width: 40ch; }
+
+/* footer */
+.foot { padding: 1.4rem 0 5.5rem; font-size: 0.9rem; color: var(--muted); }
+.foot a { color: var(--accent); font-weight: 700; }
+.foot-demo { font-size: 0.78rem; }
+
+.sticky-call {
+  position: fixed; left: 1rem; right: 1rem; bottom: 0.8rem; z-index: 60;
+  background: var(--accent); color: #fff; text-align: center; text-decoration: none;
+  font-weight: 700; padding: 0.95rem; border-radius: 8px;
+  box-shadow: 0 10px 26px rgba(34, 48, 31, 0.4); display: none;
+}
+
+@media (max-width: 840px) {
+  .hero-grid, .area-grid { grid-template-columns: 1fr; }
+  .plans { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .bar nav ul {
+    display: none; position: absolute; left: 0; right: 0; top: 100%;
+    background: var(--bg); border-bottom: 1px solid var(--line);
+    flex-direction: column; gap: 0; padding: 0.5rem 1.25rem 1rem;
+  }
+  body.nav-open .bar nav ul { display: flex; }
+  .bar nav ul a { display: block; padding: 0.6rem 0; }
+  .nav-btn { display: block; }
+  .bar-call { display: none; }
+  .sticky-call { display: block; }
+}
