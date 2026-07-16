@@ -61,6 +61,16 @@ body {
 .hero h1 em { font-style: italic; color: var(--accent); }
 .lede { font-size: 1.08rem; color: var(--muted); max-width: 56ch; margin: 0 0 1.8rem; }
 
+.inventory-line {
+  display: flex; flex-wrap: wrap; gap: 0.6rem; margin: -0.55rem 0 1.8rem;
+}
+.inventory-line span {
+  display: inline-flex; gap: 0.3rem; align-items: baseline;
+  border-left: 2px solid var(--accent); padding: 0.15rem 0.75rem;
+  color: var(--muted); font-size: 0.82rem;
+}
+.inventory-line strong { color: var(--ink); font-size: 1rem; }
+
 .offer { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.8rem; }
 .offer-item {
   border: 1px solid var(--line); border-radius: 12px; padding: 0.7rem 1rem;
@@ -98,6 +108,8 @@ body {
 }
 .chip:hover { border-color: var(--ink); }
 .chip.is-on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.result-count { margin: -0.85rem 0 1rem; color: var(--muted); font-size: 0.8rem; }
+.result-count strong { color: var(--ink); }
 
 /* cards */
 .cards {
@@ -114,6 +126,7 @@ body {
 .card a:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(20, 22, 26, 0.12); }
 .card.is-hidden { display: none; }
 .card.is-featured a { border-color: var(--accent); border-width: 1.5px; }
+.card.card-alt a { border-style: dashed; background: rgba(255, 255, 255, 0.58); }
 
 .thumb {
   display: flex; align-items: center; justify-content: center;
@@ -133,9 +146,14 @@ body {
   font-size: 0.65rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
   padding: 0.15rem 0.5rem; border-radius: 999px;
 }
+.badge-alt { background: #0c5968; }
 .card-body strong { font-size: 1.02rem; line-height: 1.25; }
 .meta { font-size: 0.78rem; color: var(--muted); }
 .idea { font-size: 0.85rem; color: var(--muted); line-height: 1.45; }
+.route {
+  margin-top: 0.35rem; color: var(--accent); font: 600 0.67rem/1.3 ui-monospace, SFMono-Regular, Consolas, monospace;
+  overflow-wrap: anywhere;
+}
 
 .no-results { color: var(--muted); font-style: italic; padding: 1rem 0; }
 

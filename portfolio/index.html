@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marius Web Studio — Demo Portfolio · 26 Las Vegas businesses</title>
-<meta name="description" content="Speculative website demos built for Las Vegas businesses by Marius Web Studio. First month free, $75/month managed.">
+<title>Marius Web Studio — Demo Portfolio · 30 live pages</title>
+<meta name="description" content="The complete Marius Web Studio portfolio: 30 live demo pages for 29 Las Vegas businesses, organized by trade and ready to preview.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +26,12 @@
     <div class="wrap">
       <p class="kicker">Demo portfolio · Las Vegas</p>
       <h1>We build the website <em>before</em> you say yes.</h1>
-      <p class="lede">Every site below was designed for a real Las Vegas business that doesn’t have its own website yet — built from its public listings, free to look at, live today. If one of them is yours: it’s ready when you are.</p>
+      <p class="lede">Every page below was designed for a real Las Vegas business from public information, free to explore and live today. If one of them is yours: it’s ready when you are.</p>
+      <div class="inventory-line" aria-label="Portfolio inventory">
+        <span><strong>30</strong> live pages</span>
+        <span><strong>29</strong> local businesses</span>
+        <span><strong>11</strong> categories</span>
+      </div>
       <div class="offer" role="group" aria-label="The offer">
         <div class="offer-item"><strong>First month free</strong><span>see it earn calls first</span></div>
         <div class="offer-item"><strong>$75/month</strong><span>hosting, edits &amp; updates included</span></div>
@@ -42,8 +47,8 @@
   <section class="book" id="book" aria-label="Demo websites">
     <div class="wrap">
       <div class="book-head">
-        <h2>Twenty‑six demos. Twenty‑six different designs.</h2>
-        <p>No two are the same template. Filter by trade or search a business name.</p>
+        <h2>Thirty live pages. Twenty‑nine local businesses.</h2>
+        <p>The complete demo inventory, including one alternate Cactus Cooler build. Filter by trade or search a business name.</p>
       </div>
 
       <div class="controls">
@@ -63,10 +68,45 @@
           <button class="chip" data-filter="pets" aria-pressed="false">Pets</button>
           <button class="chip" data-filter="books" aria-pressed="false">Books</button>
           <button class="chip" data-filter="repair" aria-pressed="false">Repair craft</button>
+          <button class="chip" data-filter="food" aria-pressed="false">Food &amp; dining</button>
         </div>
       </div>
+      <p class="result-count" id="result-count" aria-live="polite"><strong>30</strong> pages shown</p>
 
       <ul class="cards" id="cards">
+        <li class="card is-featured" data-cat="pets" data-name="bark place grooming centennial hills pet grooming apollo heights">
+          <a href="/bark-place-grooming-centennial/" data-cta="demo-open">
+            <span class="thumb" style="--a:#ffb23e;--b:#fff5df;--ink:#2e5b45" aria-hidden="true"><span class="thumb-type" style="font-weight:700">BARK<br>PLACE</span></span>
+            <span class="card-body">
+              <span class="badge">New · Pitch ready</span>
+              <strong>Bark Place Grooming</strong>
+              <span class="meta">Pet grooming · Centennial Hills · 96% recommend</span>
+              <span class="idea">A warm booking-first page that replaces the business’s parked domain with a real branded front door.</span>
+            </span>
+          </a>
+        </li>
+        <li class="card is-featured" data-cat="food" data-name="nuevo san salvador restaurant salvadoran mexican maryland parkway pupusas">
+          <a href="/nuevo-san-salvador/" data-cta="demo-open">
+            <span class="thumb" style="--a:#b62820;--b:#fff3d8;--ink:#2c501f" aria-hidden="true"><span class="thumb-type" style="font-family:'Instrument Serif',serif">Nuevo<br>San Salvador</span></span>
+            <span class="card-body">
+              <span class="badge">New · Pitch ready</span>
+              <strong>Nuevo San Salvador Restaurant</strong>
+              <span class="meta">Salvadoran &amp; Mexican · Maryland Pkwy · 750+ reviews</span>
+              <span class="idea">A bilingual-feeling menu story built around handmade pupusas, the blue storefront, and one-tap directions.</span>
+            </span>
+          </a>
+        </li>
+        <li class="card is-featured" data-cat="barber" data-name="nex level barbershop centennial hills brian reaves azure">
+          <a href="/nex-level-barbershop-centennial/" data-cta="demo-open">
+            <span class="thumb" style="--a:#d5a535;--b:#131313;--ink:#f6e6af" aria-hidden="true"><span class="thumb-type" style="font-weight:700">NEX<br>LEVEL</span></span>
+            <span class="card-body">
+              <span class="badge">New · Pitch ready</span>
+              <strong>Nex Level Barbershop</strong>
+              <span class="meta">Barber · Centennial Hills · 4.6★ Booksy</span>
+              <span class="idea">A sharp owner-led one-pager with real pricing, review proof, and a clean route into booking.</span>
+            </span>
+          </a>
+        </li>
         <li class="card is-featured" data-cat="books" data-name="las vegas books independent used bookstore eastern">
           <a href="/las-vegas-books/" data-cta="demo-open">
             <span class="thumb" style="--a:#7955e9;--b:#100b1c;--ink:#f5efe4" aria-hidden="true"><span class="thumb-type" style="font-family:'Instrument Serif',serif">LV<br>Books</span></span>
@@ -211,6 +251,12 @@
           <a href="/cactus-cooler-pools/" data-cta="demo-open">
             <span class="thumb" style="--a:#00a6b6;--b:#e6f7f8;--ink:#00606a" aria-hidden="true"><span class="thumb-type" style="font-weight:700">~~~</span></span>
             <span class="card-body"><strong>Cactus Cooler Pool Care</strong><span class="meta">Pool service · Las Vegas</span><span class="idea">Retro pool-tile pattern with a wavy waterline hero.</span></span>
+          </a>
+        </li>
+        <li class="card card-alt" data-cat="yard" data-name="cactus cooler pools alternate interactive build legacy route">
+          <a href="/cactus/" data-cta="demo-open">
+            <span class="thumb" style="--a:#12c4b8;--b:#e8f6fa;--ink:#0c5968" aria-hidden="true"><span class="thumb-type" style="font-weight:700">CACTUS<br>ALT</span></span>
+            <span class="card-body"><span class="badge badge-alt">Alternate route</span><strong>Cactus Cooler Pools — Interactive Build</strong><span class="meta">Pool service · original /cactus/ route</span><span class="idea">The original full interactive build, preserved alongside the canonical Cactus Cooler portfolio route.</span></span>
           </a>
         </li>
         <li class="card" data-cat="home" data-name="acx llc hvac plumbing emergency">

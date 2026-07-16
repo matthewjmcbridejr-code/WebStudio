@@ -2,7 +2,15 @@
 
 Static owner-facing sales samples for `demo.usemarius.com`.
 
+**Canonical source:** [`matthewjmcbridejr-code/WebStudio`](https://github.com/matthewjmcbridejr-code/WebStudio). This repository root is the production document root; older local `WEB/demo` snapshots are not authoritative.
+
 **Full portfolio index:** `https://demo.usemarius.com/portfolio/`
+
+The portfolio currently indexes **30 live route folders for 29 businesses**. `/cactus/` is the preserved alternate build for `/cactus-cooler-pools/`. Coverage is enforced with:
+
+```bash
+python3 _qa/check_portfolio.py
+```
 
 Host this `demo/` directory as the document root for the demo subdomain so these URLs resolve directly.
 
@@ -55,5 +63,13 @@ Five new no-branded-site prospects, each implemented as a distinct pure HTML/CSS
 | Tony's Alteration & Shoe Care | `tonys-alteration-shoe-care` | (702) 538-7670 | Kinetic measurement grid + fit card |
 
 CSV: `../marius_web_batch3_demo_links.csv`
+
+## Restored walk-in demos (2026-07-15)
+
+| Business | Slug | Pitch angle |
+|---|---|---|
+| Bark Place Grooming | `bark-place-grooming-centennial` | Replace a parked advertised domain with a branded front door to Pawfinity booking |
+| Nex Level Barbershop | `nex-level-barbershop-centennial` | Replace a weak third-party profile with a clean owner-led page and Booksy path |
+| Nuevo San Salvador Restaurant | `nuevo-san-salvador` | Put the menu, 750+ reviews, location, and ordering path on one branded page |
 
 If the hosting platform currently points `demo.usemarius.com` somewhere else, add or update the external DNS/hosting mapping outside this static workspace. No secrets or provider config are stored here.

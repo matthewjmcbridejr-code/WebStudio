@@ -5,7 +5,18 @@
   var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
   var q = document.getElementById("q");
   var empty = document.getElementById("no-results");
+  var resultCount = document.getElementById("result-count");
   var activeFilter = "all";
+
+  cards.forEach(function (card) {
+    var link = card.querySelector("a[href^='/']");
+    var body = card.querySelector(".card-body");
+    if (!link || !body || body.querySelector(".route")) return;
+    var route = document.createElement("span");
+    route.className = "route";
+    route.textContent = link.getAttribute("href");
+    body.appendChild(route);
+  });
 
   function apply() {
     var term = (q.value || "").trim().toLowerCase();
@@ -18,6 +29,9 @@
       if (show) shown++;
     });
     empty.hidden = shown > 0;
+    if (resultCount) {
+      resultCount.innerHTML = "<strong>" + shown + "</strong> " + (shown === 1 ? "page" : "pages") + " shown";
+    }
   }
 
   chips.forEach(function (chip) {
